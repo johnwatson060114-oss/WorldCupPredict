@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T21:11:45+08:00",
+  "generatedAt": "2026-11-23T23:48:11+08:00",
   "status": "selected_on_chronological_validation",
   "validationSet": "FIFA World Cup 2018 and 2022",
   "eloAllocationWeight": 1.0,
@@ -12,34 +12,34 @@
   "validationMatches": 128,
   "candidates": {
     "0.0": {
-      "log_loss": 1.0581772913651954,
-      "rps": 0.23056142745863228,
-      "brier": 0.6365489101834558,
-      "calibration_error": 0.059635416666666684
+      "log_loss": 1.058203972914208,
+      "rps": 0.23056698453303995,
+      "brier": 0.6365646430639715,
+      "calibration_error": 0.05963541666666668
     },
     "0.25": {
-      "log_loss": 1.0300558902393315,
-      "rps": 0.22090673764592142,
-      "brier": 0.6167556386993428,
-      "calibration_error": 0.05885416666666665
+      "log_loss": 1.030170844728844,
+      "rps": 0.22094206137011232,
+      "brier": 0.6168330348288684,
+      "calibration_error": 0.057812499999999996
     },
     "0.5": {
-      "log_loss": 1.010071732574105,
-      "rps": 0.21366023848510862,
-      "brier": 0.6014734026405828,
+      "log_loss": 1.0102489560261083,
+      "rps": 0.2137190475888081,
+      "brier": 0.6016031011659803,
       "calibration_error": 0.06770833333333331
     },
     "0.75": {
-      "log_loss": 0.9983510532298464,
-      "rps": 0.2087984783421387,
-      "brier": 0.5907373062905825,
-      "calibration_error": 0.07369791666666668
+      "log_loss": 0.9985665809060766,
+      "rps": 0.20887385160299696,
+      "brier": 0.5909086087625931,
+      "calibration_error": 0.07552083333333334
     },
     "1.0": {
-      "log_loss": 0.9957326661742208,
-      "rps": 0.20619821474173092,
-      "brier": 0.5844224135705199,
-      "calibration_error": 0.06848958333333335
+      "log_loss": 0.9959635348909119,
+      "rps": 0.206283256259524,
+      "brier": 0.5846241667813067,
+      "calibration_error": 0.065625
     }
   },
   "selectionRule": "lowest chronological validation log loss; tie-break by RPS",
